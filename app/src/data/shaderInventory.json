@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-20T00:00:00.000Z",
+  "sourceBase": "clean-room public export",
+  "totalShaders": 0,
+  "byStage": {
+    "compute": 0,
+    "pixel": 0
+  },
+  "withViews": 0,
+  "withInterface": 0,
+  "withRayQuery": 0,
+  "withPrecisionGuard": 0,
+  "totalPreciseQualifiers": 0,
+  "precisionFaults": 0,
+  "rootSigViolations": 0,
+  "orphanCompanions": [],
+  "hardcodedNvHeapCount": 0,
+  "hardcodedNvNullCount": 0,
+  "ok": true,
+  "items": []
+}
